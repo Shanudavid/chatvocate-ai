@@ -1,0 +1,7 @@
+Django
+djangorestframework
+django-cors-headers
+chromadb
+openai
+pypdf
+python-dotenv

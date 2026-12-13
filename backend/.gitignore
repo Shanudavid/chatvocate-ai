@@ -1,0 +1,29 @@
+
+# Secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+env/
+myvirtualenv/
+
+# Django
+**/db.sqlite3
+**/db.sqlite3-journal
+
+# ChromaDB
+**/chroma_db/
+
+# React
+**/node_modules/
+**/dist/
+
+# Editors
+.vscode/
+.idea/
